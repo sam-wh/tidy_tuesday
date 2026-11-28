@@ -1,4 +1,4 @@
-# Tidy Tuesday 2026 #46: Filming Locations
+# Tidy Tuesday 2026 #47: Filming Locations
 
 I enjoy cheesy Canadian-produced sci-fi shows so I decided to look at the history of productions being filmed in Vancouver, CA. Originally I wanted to look at both Toronto and Vancouver, but I decided to scale it back so I could focus on learning the thing I wanted to learn, which was how to make either a bubble or a waffle chart. I ended up deciding on the waffle chart because I thought [this graph](https://r-graph-gallery.com/web-waffle-for-time-evolution.html) looked cool. The largest number of productions filmed in a year in Vancouver was 34 films in 2007.
 
